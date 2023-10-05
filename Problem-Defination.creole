@@ -1,0 +1,8 @@
+# Need Statement
+
+
+
+|Sl.no|Question|Answer|Objective|constraint|Function|
+|1|What kind of Machine?|Chips Packing and Loading to the boxes|Yes|||
+|2|Should the machine be automated, semiautomated or manual?|||||
+|3|What should be the weight of the machine?|||||
