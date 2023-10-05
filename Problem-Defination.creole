@@ -6,3 +6,11 @@
 |1|What kind of Machine?|Chips Packing and Loading to the boxes|Yes|||
 |2|Should the machine be automated, semiautomated or manual?|||||
 |3|What should be the weight of the machine?|||||
+|4|What should be the size of the machine?|||||
+|5|What are the other features other than the packing?|||||
+|6|How much quantity of chips does machine has to pack in one packet?|||||
+|7|whether the machine should be fixed at one place or it should be movable?|||||
+|8|For how much time does the machine should work for continuously?|||||
+|9|What kind of material can we use (toxic or non toxic)?|||||
+|10|For how many time the machine should work for a day?|||||
+|11|
