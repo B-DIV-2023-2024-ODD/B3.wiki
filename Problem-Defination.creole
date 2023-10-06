@@ -1,10 +1,17 @@
 # Need Statement
 
+A Belgavi based industry needs an automatic or semiautomatic system to reduce human efforts and safety while loading unloading the raw materials into the production system to decrease the production time and quality.
+
+When designing a chips packing machine from a clients prospective, it's essential to focus on functionality and features that meet their specific needs and preferences.
+## Question and answer
+
+----
+
 
 
 |Sl.no|Question|Answer|Objective|constraint|Function|
 |1|What kind of Machine?|Chips Packing and Loading it to the boxes|Yes|||
-|2|Should the machine be automated, semiautomated or manual?|||||
+|2|Should the machine be automated, semiautomated or manual?|automated||||
 |3|What should be the weight of the machine?|||||
 |4|What should be the size of the machine?|||||
 |5|What are the other features other than the packing?|||||
