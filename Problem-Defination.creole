@@ -9,19 +9,19 @@ When designing a chips packing machine from a clients prospective, it's essentia
 
 |Sl.no|Question|Answer|Objective|constraint|Function|
 |1|What kind of Machine?|Chips Packing and Loading it to the boxes|Yes|||
-|2|Should the machine be automated, semiautomated or manual?|automated||||
-|3|What should be the weight of the machine?|||||
-|4|What should be the size of the machine?|||||
-|5|What are the other features other than the packing?|||||
-|6|How much quantity of chips does machine has to pack in one packet?|||||
-|7|whether the machine should be fixed at one place or it should be movable?|||||
-|8|For how much time does the machine should work for continuously?|||||
-|9|What kind of material can we use (toxic or non toxic)?|||||
-|10|For how many time the machine should work for a day?|||||
-|11|Whether the machine should detect the quantity of the Chips?|||||
-|12|Does the machine should have the feature of indication?|||||
-|13|Does the Machine should have automatic packing in boxes?|||||
-|14|
+|2|Should the machine be automated, semiautomated or manual?|automated||Yes||
+|3|What should be the weight of the machine?|Aprroximately 7 to 8kgs||Yes||
+|4|What should be the size of the machine?|it should be 6ft*6ft*6ft ||Yes||
+|5|What are the other features other than the packing?|after  packing of the packets, the packets should be transfered into the boxes and should have a syreighn after a packing of each packet|||Yes|
+|6|How much quantity of chips does machine has to pack in one packet?|it should pack 28 grams each in one pack||Yes||
+|7|whether the machine should be fixed at one place or it should be movable?|The machine should be fixed at a position||Yes||
+|8|For how much time does the machine should work for continuously?|approximately for 4 hours continuously|||Yes|
+|9|What kind of material can we use (toxic or non toxic)?|non toxic as it is packing eatable products|||Yes|
+|10|For how many time the machine should work for a day?|it should work for 6 times in a 24 hours||yes||
+|11|Whether the machine should detect the quantity of the Chips?|it should have a indicating sound when the chips are overfilled|||yes|
+|12|Does the machine should have the feature of indication?|it should have indication sound|||Yes|
+|13|Does the Machine should have automatic packing in boxes?|the machine should pack the filled packets into the box and attach the company logo to the box|||Yes|
+|14|What should be the cost of each machin|It should cost around Rs10,000 each||Yes||
 
 
 
