@@ -22,6 +22,8 @@ When designing a chips packing machine from a clients prospective, it's essentia
 |14|What should be the cost of each machine?|It should cost around Rs7,000 each||Yes||
 |15|what should be the number of packets to be packed in 1 minute|It should pack 3 packets in one minute||Yes||
 
+
+
 ### Basic survey and requirements
 Table 2: Observation from literature survey
 
@@ -34,6 +36,8 @@ Table 2: Observation from literature survey
 |6|Number of packets to be packed|It should pack 3packets in one minute so the production and economy has to be increased|
 |7|Cost of each machine|it should be with in minimum budjet of Rs7000|
 
+
+
 ### Identifying Client's Objectives
 Prepare a list of design objectives
 
@@ -43,6 +47,7 @@ Prepare a list of design objectives
 |01| Machine should be Movable|
 |02| Machine should use materials which are non toxic |
 |03| Machine should be Automatic |
+
 
 ## Problem definition version 1.1 :- 
 
@@ -65,6 +70,7 @@ Design a automatic chips packing machine, which will able to move easily, produc
 Problem definition version 1.2:-
 
 Design a automatic chips packing machine, which will have dimensions of 6 cubic ft, and has weight of 7 to 8 kgs, machine must exceed the packing of packets in boxes and should have a function of labeling the seal of the company automatically, machine should pack 3 packets in each minute and should work  for 5 attempts in a each 24 hours and has to work for 4 hours continuously. machine should exceed with in the minimum cost.
+
 
 # 5 Establish Functions
 
