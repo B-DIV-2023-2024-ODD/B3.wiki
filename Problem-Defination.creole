@@ -21,7 +21,7 @@ When designing a chips packing machine from a clients prospective, it's essentia
 |11|Whether the machine should detect the quantity of the Chips?|it should have a indicating sound when the chips are overfilled|||yes|
 |12|Does the machine should have the feature of indication?|it should have indication sound|||Yes|
 |13|Does the Machine should have automatic packing in boxes?|the machine should pack the filled packets into the box and attach the company logo to the box|||Yes|
-|14|What should be the cost of each machin|It should cost around Rs10,000 each||Yes||
+|14|What should be the cost of each machine?|It should cost around Rs10,000 each||Yes||
 
 
 
