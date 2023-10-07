@@ -4,6 +4,7 @@ A Belgavi based industry needs an automatic or semiautomatic system to reduce hu
 
 When designing a chips packing machine from a clients prospective, it's essential to focus on functionality and features that meet their specific needs and preferences.
 
+
 ##Question and answer
 |Sl.no|Question|Answer|Objective|constraint|Function|
 |1|What kind of Machine?|Chips Packing and Loading it to the boxes|Yes|||
@@ -38,6 +39,7 @@ Table 2: Observation from literature survey
 
 
 
+
 ### Identifying Client's Objectives
 Prepare a list of design objectives
 
@@ -47,6 +49,7 @@ Prepare a list of design objectives
 |01| Machine should be Movable|
 |02| Machine should use materials which are non toxic |
 |03| Machine should be Automatic |
+
 
 
 ## Problem definition version 1.1 :- 
