@@ -1,12 +1,10 @@
-# Need Statement
+# Need statement
 
 A Belgavi based industry needs an automatic or semiautomatic system to reduce human efforts and safety while loading unloading the raw materials into the production system to decrease the production time and quality.
 
 When designing a chips packing machine from a clients prospective, it's essential to focus on functionality and features that meet their specific needs and preferences.
-##Questions and answers
 
-
-
+##Question and answer
 |Sl.no|Question|Answer|Objective|constraint|Function|
 |1|What kind of Machine?|Chips Packing and Loading it to the boxes|Yes|||
 |2|Should the machine be automated, semiautomated or manual?|automated||Yes||
@@ -14,22 +12,74 @@ When designing a chips packing machine from a clients prospective, it's essentia
 |4|What should be the size of the machine?|it should be 6ft*6ft*6ft ||Yes||
 |5|What are the other features other than the packing?|after  packing of the packets, the packets should be transfered into the boxes and should have a syreighn after a packing of each packet|||Yes|
 |6|How much quantity of chips does machine has to pack in one packet?|it should pack 28 grams each in one pack||Yes||
-|7|whether the machine should be fixed at one place or it should be movable?|The machine should be fixed at a position||Yes||
+|7|whether the machine should be fixed at one place or it should be movable?|The machine should be movable||Yes||
 |8|For how much time does the machine should work for continuously?|approximately for 4 hours continuously|||Yes|
 |9|What kind of material can we use (toxic or non toxic)?|non toxic as it is packing eatable products|||Yes|
 |10|For how many time the machine should work for a day?|it should work for 6 times in a 24 hours||yes||
 |11|Whether the machine should detect the quantity of the Chips?|it should have a indicating sound when the chips are overfilled|||yes|
 |12|Does the machine should have the feature of indication?|it should have indication sound|||Yes|
 |13|Does the Machine should have automatic packing in boxes?|the machine should pack the filled packets into the box and attach the company logo to the box|||Yes|
-|14|What should be the cost of each machine?|It should cost around Rs10,000 each||Yes||
+|14|What should be the cost of each machine?|It should cost around Rs7,000 each||Yes||
+|15|what should be the number of packets to be packed in 1 minute|It should pack 3 packets in one minute||Yes||
 
-1.2Basic survey and requirements
+### Basic survey and requirements
+Table 2: Observation from literature survey
 
+|Sl.No|Observation from Surveys|Requirements|
+|1|Materials to be used|Non toxix|
+|2|Weight of the machine|It should be 7 to 8 kgs|
+|3|Number of attempts|It should work for 6 times in 24 hours|
+|4|Indicator|It should have a sound when each packet and each box packed|
+|5|Size of the machine|It should be around 6ft*6ft*6ft in dimensions|
+|6|Number of packets to be packed|It should pack 3packets in one minute so the production and economy has to be increased|
+|7|Cost of each machine|it should be with in minimum budjet of Rs7000|
 
+### Identifying Client's Objectives
+Prepare a list of design objectives
 
+            Table:3 Objectives identified
 
+|Sl.No|Objectives|
+|01| Machine should be Movable|
+|02| Machine should use materials which are non toxic |
+|03| Machine should be Automatic |
 
+## Problem definition version 1.1 :- 
 
+Design a automatic chips packing machine, which will able to move easily, products which will manufacture non toxic products.
+
+### Identify constraints 
+   Step 1: Prepare a list of desighn constraints
+
+               Table 4: Identified Constraints
+|Sl. no| Constraints|
+|01| Machine should be approximately 7 to 8 kgs|
+|02| Machine should have dimensions of 6 cubic ft|
+|03| Machine has to work for 4hours continuously|
+|04| machine should work for 5 attempts|
+|05| It must be non toxic|
+|06| Cost of each machine has to cost under 7000rs|
+|07| Machine should pack 3 packets in per minute|
+|08| Machine has to pack the packets in boxes and label the company seal|
+
+Problem definition version 1.2:-
+
+Design a automatic chips packing machine, which will have dimensions of 6 cubic ft, and has weight of 7 to 8 kgs, machine must exceed the packing of packets in boxes and should have a function of labeling the seal of the company automatically, machine should pack 3 packets in each minute and should work  for 5 attempts in a each 24 hours and has to work for 4 hours continuously. machine should exceed with in the minimum cost.
+
+# 5 Establish Functions
+
+   Step 1: prepare a list of design Functions 
+                  
+                Table 5: Identified Functions 
+| Sl.No|Fuctions|
+|01| Detect the packets|
+|02| Packing should be hyginic |
+|03| Indication after each packing|
+|04| packing of packets in the boxes and attaching the seal|
+
+## Problem definition version 1.3:-
+
+Design a automatic chips packing machine, which is able to do accurate and hygienic packing of of packets and boxing the packets and labeling, it should be movable and should have the dimensions of 6cubic ft. machine should detect the packets after packing 28 grams of chips, the machine should pack the packets in box and should attach the seal of the company. 
 
 
 
