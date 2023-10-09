@@ -1,10 +1,4 @@
-# EngineeringExploration
-## Groupinformation
 
-|SL.No|Name|Division|
-|1|Swagat|B|
-|2|Anand|B|
-|3|Pratidnya|B|
 
 
  
